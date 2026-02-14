@@ -11,8 +11,8 @@ Step1: 創建訂閱連結
 2. 開啟後點擊`下載設定檔 `<br>
    <img alt="img_4.png" src="img_4.png" width="400"/>
 
-3. 點擊`機場訂閱`, 選擇其中一個即可<br>
-   <img alt="img_5.png" src="img_5.png" width="500"/>
+3. 點擊`機場訂閱 (...)`, 選擇其中一個即可<br>
+   <img alt="img_5.png" src="img_5.png" width="600"/>
 
 4. 點擊`創建連結`<br>
    <img alt="img_6.png" height="500" src="img_6.png"/>
