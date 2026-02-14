@@ -42,3 +42,7 @@ Step3: 配置翻牆軟件
 - [V2rayN](V2rayN)
 - [Sing-box](Sing-box)
 - [Shadowrocket](Shadowrocket)
+
+> 連接認證配置會不定時進行更新
+> 
+> 若遇到連接失敗, 請於各翻牆軟體內更新訂閱
