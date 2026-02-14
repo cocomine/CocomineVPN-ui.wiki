@@ -10,7 +10,7 @@ Step1: 下載 Sing-box
 
 Step2: 配置 Sing-box 訂閱連結
 ---
-1. 於網站 https://vpn.cocomine.cc 上選擇一任何一個已開啟的節點
+1. 於網站 https://vpn.cocomine.cc 上選擇任何一個已開啟的節點
 
 2. 點擊`下載設定檔`
 

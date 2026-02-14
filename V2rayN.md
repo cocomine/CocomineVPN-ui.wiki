@@ -26,7 +26,7 @@ V2rayN版本眾多, Windows用戶請下載包含`windows`的檔案, Linux用戶�
 
 Step2: 配置 V2rayN 訂閱連結
 ---
-1. 於網站 https://vpn.cocomine.cc 上選擇一任何一個已開啟的節點
+1. 於網站 https://vpn.cocomine.cc 上選擇任何一個已開啟的節點
 
 2. 點擊`下載設定檔`
 
