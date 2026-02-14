@@ -4,9 +4,30 @@
 
 Step1: 創建訂閱連結
 ---
-如果你之前已創建了訂閱連結，請跳過此步驟。
+> 如果你之前已創建了訂閱連結，請跳過此步驟。
 
-TODO: 在此處添加創建訂閱連結的詳細步驟。
+1. 先到網站 https://vpn.cocomine.cc 開啟任意節點
+
+2. 開啟後點擊`下載設定檔 `<br>
+   <img alt="img_4.png" src="img_4.png" width="400"/>
+
+3. 點擊`機場訂閱`, 選擇其中一個即可<br>
+   <img alt="img_5.png" src="img_5.png" width="500"/>
+
+4. 點擊`創建連結`<br>
+   <img alt="img_6.png" height="500" src="img_6.png"/>
+
+5. 創建成功後你將看到以下訊息:
+   > 成功創建訂閱連結, 連結有效期為90天
+   > 
+   > 此訂閱連結已包含所有節點,毋須逐個節點匯入
+
+   <img alt="img_7.png" height="500" src="img_7.png"/>
+
+6. 點擊`顯示`將會展示二維碼以及連結 <br>
+   <img alt="img_8.png" src="img_8.png" width="400"/><br>
+   <img alt="img_9.png" src="img_9.png" width="400"/>
+
 
 Step2: 安裝翻牆軟件
 ---
