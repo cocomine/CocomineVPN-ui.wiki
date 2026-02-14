@@ -2,7 +2,7 @@ V2rayN (Windows & Linux)
 ===
 
 
-Step1: 下載V2rayN
+Step1: 下載 V2rayN
 ---
 前往[V2rayN GitHub釋出頁面](https://github.com/2dust/v2rayN/releases)下載V2rayN應用程式。
 
