@@ -48,47 +48,49 @@ Step3: 匯入訂閱連結至 V2rayN
    
    > 或者直接於程式上按下鍵盤上的`Ctrl + V`
    
-   <img alt="img_13.png" src="img_13.png" width="500"/>
+   <img alt="img_13.png" src="img_13.png" width="600"/>
 
 4. 點擊`订阅分组` > `更新全部订阅(不通过代理)`<br>
-   <img alt="img_14.png" src="img_14.png" width="500"/>
+   <img alt="img_14.png" src="img_14.png" width="600"/>
 
 5. 當你成功看見所有節點資訊時即代表成功匯入<br>
-   <img alt="img_15.png" src="img_15.png" width="500"/>
+   <img alt="img_15.png" src="img_15.png" width="600"/>
 
 
 Step4: 連接節點
 ---
 1. 在程式介面中選擇你要連接的節點(前題節點已開啟), 然後按下鍵盤上的`Enter`按鈕, 或者按下滑鼠右鍵選擇`设为活动`<br>
-   <img alt="img_18.png" src="img_18.png" width="500"/>
-   <img alt="img_19.png" src="img_19.png" width="500"/>
+   <img alt="img_18.png" src="img_18.png" width="600"/>
+   <img alt="img_19.png" src="img_19.png" width="600"/>
 
 2. 在程式底部`系統代理`選單中選擇`自动配置系统代理`代理<br>
-   <img alt="img_20.png" src="img_20.png" width="500"/>
+   <img alt="img_20.png" src="img_20.png" width="600"/>
 
 3. 當你成功連接後你將看到`当前延迟`將有一個數值<br>
-   <img alt="img_21.png" src="img_21.png" width="500"/>
+   <img alt="img_21.png" src="img_21.png" width="600"/>
 
 
 其它設置
 ---
 以下為可選設定, 可視情況設定
 
+
 ### 設置路由模式
 在程式底部`路由`選單中選擇`全局(Global)`, `黑名单(Blacklist)` 或 `绕过大陆(Whitelist)`
 
-<img alt="img_22.png" src="img_22.png" width="500"/>
+<img alt="img_22.png" src="img_22.png" width="600"/>
 
 + 全局(Global): 所有數據都會通過翻牆軟件
 + 黑名单(Blacklist): 只有被大陸封鎖的網站數據會通過翻牆軟件, 其他數據直接連接
 + 绕过大陆(Whitelist): 只有大陸的網站數據會直接連接, 其他數據會通過翻牆軟件
+
 
 ### 設置Tun模式
 在程式底部點擊`启用 Tun`, 此時程式將要求系統管理員權限, 點擊`是`後程式將會自動安裝Tun驅動, 安裝完成後即可使用Tun模式
 
 程式重新啟動後您可能需要再次點擊`启用 Tun`
 
-<img alt="img_23.png" src="img_23.png" width="500"/>
+<img alt="img_23.png" src="img_23.png" width="600"/>
 
 Tun模式將會創建一個虛擬網路介面, 讓所有數據都通過翻牆軟件, 不會影響到其他應用程式的網路連接
 

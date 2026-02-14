@@ -8,7 +8,7 @@ Step1: 創建訂閱連結
 
 1. 先到網站 https://vpn.cocomine.cc 開啟任意節點
 
-2. 開啟後點擊`下載設定檔 `<br>
+2. 開啟後點擊`下載設定檔`<br>
    <img alt="img_4.png" src="img_4.png" width="400"/>
 
 3. 點擊`機場訂閱 (...)`, 選擇其中一個即可<br>
