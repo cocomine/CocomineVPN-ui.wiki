@@ -4,7 +4,8 @@ Sing-box (Android)
 
 Step1: 下載 Sing-box
 ---
-前往[Google Play商店Sing-box頁面](https://play.google.com/store/apps/details?id=io.nekohasekai.sfa)下載並安裝Sing-box應用程式。<br>
+前往[Google Play商店Sing-box頁面](https://play.google.com/store/apps/details?id=io.nekohasekai.sfa)下載並安裝Sing-box應用程式。
+
 ![img_1.png](img_1.png)
 
 
@@ -14,19 +15,23 @@ Step2: 配置 Sing-box 訂閱連結
 
 2. 點擊`下載設定檔`
 
-3. 點擊`機場訂閱 (Sing-box)`<br>
+3. 點擊`機場訂閱 (Sing-box)`
+
    <img alt="img_24.png" src="img_24.png" width="600"/>
 
-4. 點擊`顯示`將會展示二維碼以及連結<br>
+4. 點擊`顯示`將會展示二維碼以及連結
+
    <img alt="img_25.png" height="600" src="img_25.png"/>
 
 
 Step3: 匯入訂閱連結至 Sing-box
 ---
-1. 點擊右上角`+`按鈕<br>
+1. 點擊右上角`+`按鈕
+
    <img alt="img_26.png" width="500" src="img_26.png"/>
 
-2. 點擊`掃描二維碼`<br>
+2. 點擊`掃描二維碼`
+
    <img alt="img_27.png" src="img_27.png" width="500"/>
 
 3. 掃描前面步驟中展示的二維碼, 如果你在手機上開啟網頁你可以直接點擊`直接導入`
@@ -34,24 +39,29 @@ Step3: 匯入訂閱連結至 Sing-box
     <img alt="img_28.png" src="img_28.png" width="500"/>
     <img alt="img_29.png" src="img_29.png" width="500"/>
 
-4. 然後點擊`建立`<br>
+4. 然後點擊`建立`
+
    <img alt="img_30.png" src="img_30.png" width="500"/>
 
 
 Step4: 連接節點
 ---
-1. 點擊右下角`▶`按鈕<br>
+1. 點擊右下角`▶`按鈕
+
    <img alt="img_31.png" src="img_31.png" width="500"/>
 
    > 如果提示需要安裝vpn設定檔, 請點擊允許安裝
 
-2. 你將看到以下介面<br>
+2. 你將看到以下介面
+
    <img alt="Screenshot_2026-02-15-01-16-20-382_io.nekohasekai.sfa.jpg" src="Screenshot_2026-02-15-01-16-20-382_io.nekohasekai.sfa.jpg" width="500"/>
 
-3. 點擊以下按鈕進入選擇介面<br>
+3. 點擊以下按鈕進入選擇介面
+
    <img alt="img_32.png" src="img_32.png" width="500"/>
 
-4. 選擇你要連接的節點(前題節點已開啟)<br>
+4. 選擇你要連接的節點(前題節點已開啟)
+
    <img alt="img_33.png" src="img_33.png" width="500"/>
 
 5. 當你看到有延遲數值或在主介面看到有上傳下載數據即代表已成功連接
